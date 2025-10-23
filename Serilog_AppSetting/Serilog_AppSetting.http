@@ -1,0 +1,6 @@
+@Serilog_AppSetting_HostAddress = http://localhost:5043
+
+GET {{Serilog_AppSetting_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
